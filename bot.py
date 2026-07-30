@@ -20,8 +20,8 @@ from fastapi.responses import PlainTextResponse
 
 # ---------------------------------------------------------------- config ----
 BOT_TOKEN = os.environ["BOT_TOKEN"]                    # from @BotFather
-LLM_API_KEY = os.environ["LLM_API_KEY"]                # your OpenAI-compatible key
-LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1")
+LLM_API_KEY = os.environ["AIPIPE_TOKEN"]               # AI Pipe token
+LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "https://aipipe.org/openai/v1")
 MODEL = os.environ.get("MODEL", "gpt-4o")              # use a frontier model!
 BASE_URL = os.environ.get("BASE_URL", "http://localhost:8000")  # your public host
 
